@@ -64,10 +64,11 @@ class AdvantageTest(unittest.TestCase):
         self.assertEqual(r["候选"][1]["核验"][5]["状态"], "待复测")
 
     def test_defending_share_does_not_imply_growth(self):
-        self.g.update(原局="500/1000", 仅我="750/1000", 仅对手="50/1000", 双方="250/1000")
+        self.g.update(原局="500/1000", 仅我="750/1000", 仅对手="50/1000", 同等="100/1000", 双方="250/1000")
         r = analyze(self.data)
         self.assertEqual(r["候选"][1]["双方相对原局百分点"], -25)
         self.assertIn("防守", r["下一步"])
+        self.assertIn("撤回", r["下一步"])
 
     def test_constraint_and_design_vetoes(self):
         self.data["性质"] = "实测"

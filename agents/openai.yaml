@@ -1,4 +1,4 @@
 interface:
   display_name: "hiccai-advantage · 尖刀优势"
-  short_description: "从顾客改选、交付能力和对手跟进中找出值得主打的优势与验证方向"
-  default_prompt: "用 $hiccai-advantage 判断我们最值得主打哪项优势。请给出对照证据、最强反例和下一次验证。"
+  short_description: "从订单发现隐性优势，拆解能力组合，检验顾客是否为领先而改选"
+  default_prompt: "用 $hiccai-advantage 从我的成交和丢单记录里找出值得验证的优势，区分达到同等水平与真正领先，给我一页决策卡。"
